@@ -1,0 +1,16 @@
+name: Sprawdzenie CI
+
+on: [push]
+jobs:
+test-projektu
+runs-on: ubuntu-latest
+
+steps:
+- name: Pobranie kodu z repozytorium
+  uses: actions/checkout@v4
+
+-name: Wypisanie wersji narzedzia
+  run: python3 --version
+
+-name:Uruchomienie testu
+  run: python3 app.py
