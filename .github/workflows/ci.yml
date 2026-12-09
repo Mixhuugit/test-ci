@@ -1,6 +1,8 @@
 name: Sprawdzenie CI
 
-on: [push]jobs:
+on: [push] 
+
+jobs:
 test-projektu:
 runs-on: ubuntu-latest
 
