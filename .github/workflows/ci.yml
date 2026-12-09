@@ -2,7 +2,7 @@ name: Sprawdzenie CI
 
 on: [push]
 jobs:
-test-projektu
+test-projektu:
 runs-on: ubuntu-latest
 
 steps:
