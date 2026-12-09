@@ -12,5 +12,5 @@ steps:
 -name: Wypisanie wersji narzedzia
   run: python3 --version
 
--name:Uruchomienie testu
+-name: Uruchomienie testu
   run: python3 app.py
